@@ -18,8 +18,8 @@
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://drive.google.com/file/d/1Sw-MBGn2iGmPTajAuKW4jsM_MbDcqQo1/view?usp=sharing"
 title = "Freedom Farmers Face Cuts"
-tagline = "A sentence or two that sets up the story and makes the reader want to scroll."
-byline = "By Natalia Banos Delgado, Sarah Banapour, Hadeel Eljarrari, Sharon Ochola and Nadege Bizimungu."
+tagline = "How community intiatives help communities impacted by federal cuts"
+byline = "By Natalia Baños Delgado, Sarah Banapour, Hadeel Eljarrari, Sharon Ochola and Nadege Bizimungu."
 date = ""
 # Short summary used by search engines and social media previews.
 description = ""
