@@ -10,24 +10,22 @@
 
 Here is an example of my website.
 
-# Even though you can’t change fonts or other things, titles are allowed.
+# The Dream&nbsp;
 
-&nbsp;
-
-Start writing your story here. Replace this paragraph with your own words. Everything you type in this file appears in the reading column below the opener, and the title, tagline and byline come from settings.toml.
+If you live on Macarthur Boulevard, chances are you know Homies Empowerment. What started as an afterschool program became a community space, thrift store, and educational initiative located on the opposite building on The FREEdom Store (7637) and The Care Center (7645) Macarthur. With the work of more than 50 people.&nbsp;
 
 ```
 embed: pullquote
 cite: Someone you interviewed
 
-A memorable sentence from your reporting, pulled out of the story so it stands on its own.
+Maybe make this a quote of Selena and what homies has given her or like why she joined?
 ```
 
 &nbsp;
 
-A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 
-**Adding embed code**
+**First video, the dream:**
 
 ```
 <iframe width="560" height="315" src="https://www.youtube.com/embed/wHQFDvM3834?si=an2tICvj7QXtT6Le" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -35,9 +33,13 @@ A code block like the one above is how you place a pull quote, photo, chart, vid
 
 &nbsp;
 
-I can put stuff after and it will make it look better and be nicer lol. A code block like the one above is how you place a pull quote, photo, chart, video, timeline, map or pop-up in the story. Text before it and after it flows around the media, so write your paragraphs, drop in a code block wherever an embed belongs, and keep writing. The README lists every kind of embed and its options, and the demo story shows them all in action.
+And then yes, but if you are someone who goes to their weekly food banks,
 
 &nbsp;
+
+&nbsp;\<\!-- ADD MAP MOVING AROUND FROM THE OLD LOCATION TO THE NEW LOCATION \--\>&nbsp;
+
+The thing below will be the map moving around from location to location
 
 ```
 caption: Will appear below the graphic.
@@ -45,6 +47,83 @@ credit: Chart: Jane Doe, BART.
 size: large
 <div style="min-height:593px" id="datawrapper-vis-a1llf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1llf/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1llf"></script><noscript><img src="https://datawrapper.dwcdn.net/a1llf/full.png" alt="AC Transit Contingency Plan for Emeryville Bus Lines (Locator map)" /></noscript></div>
 ```
+
+&nbsp;
+
+Fannie Lou Hamer’s Framework
+
+&nbsp;
+
+# The Reality
+
+&nbsp;
+
+We’ve lost money, we’ve lost people, we’ve lost buildings, we’ve closed initiatives.&nbsp;
+
+Second Video
+
+```
+Embed: Video
+```
+
+&nbsp;
+
+### Not only that, the country is also changing.&nbsp;
+
+&nbsp;
+
+Calfresh cuts. What have they been?
+
+```
+Embed: timeline
+
+```
+
+&nbsp;
+
+What about Oakland and Macarthur Area specifically
+
+```
+Embed: Graph about imapcts in oakland adn to its population
+```
+
+&nbsp;
+
+### The people
+
+&nbsp;
+
+Who do they help? The people and what they do.
+
+&nbsp;
+
+```
+Embed: Storymap
+```
+
+&nbsp;
+
+Include images of them?
+
+What is their story? Fill in with text of their statements, could be pictures in the back and pop ups throughout with the quotes.&nbsp;
+
+&nbsp;
+
+# The Present
+
+&nbsp;
+
+Photo essay of the farm now\!
+
+&nbsp;
+
+```
+Embed: Scrollyphotos
+```
+
+&nbsp;
+
+&nbsp;
 
 &nbsp;
 
