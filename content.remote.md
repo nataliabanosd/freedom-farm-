@@ -8,7 +8,7 @@
 
 &nbsp;
 
-Here is an example of my website.
+Begging with the two sisters, maybe have photoessay?
 
 # The Dream&nbsp;
 
@@ -34,6 +34,12 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 &nbsp;
 
 And then yes, but if you are someone who goes to their weekly food banks,
+
+&nbsp;
+
+```
+embed: drawpath
+```
 
 &nbsp;
 
@@ -72,19 +78,15 @@ Embed: Video
 
 &nbsp;
 
-Calfresh cuts. What have they been?
+Prices have increased.&nbsp;
+
+—&nbsp;
+
+Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 
 ```
 Embed: timeline
 
-```
-
-&nbsp;
-
-What about Oakland and Macarthur Area specifically
-
-```
-Embed: Graph about imapcts in oakland adn to its population
 ```
 
 &nbsp;
@@ -113,7 +115,16 @@ What is their story? Fill in with text of their statements, could be pictures in
 
 &nbsp;
 
-Photo essay of the farm now\!
+Photo essay of the farm now:
+
+1. &nbsp;Establishing shot of line.&nbsp;  
+2. Two sisters with empty food carts  
+3. Hands  
+4. Actually food distribution  
+5. mORE  
+6. Pics  
+7. Pics  
+8. Closing with sisters having food
 
 &nbsp;
 
