@@ -28,7 +28,7 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 **First video, the dream:**
 
 ```
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wHQFDvM3834?si=an2tICvj7QXtT6Le" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z0QqO8LUjFo?si=2VVgoRIYhUCAu748" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
