@@ -10,14 +10,14 @@ Calfresh cuts, increase in prices.&nbsp;
 
 ```
 embed: pullquote
-cite: Esmeralda Vargas
+cite: Esmeralda Vargas, Freedom Farm beneficiary
 
-"It's very, very expensive to live in the Bay Area," she said. "We're not on the street; we're able to pay our rent and everything. I just wanted to help him more."
+It's very, very expensive to live in the Bay Area, we're not on the street; we're able to pay our rent and everything. I just wanted to help him more.
 ```
 
-# The Dream&nbsp;
+&nbsp;
 
-Homies began in 2009 to fill in.&nbsp;
+Storymap
 
 ```
 <iframe src="https://uploads.knightlab.com/storymapjs/b1787202feb10893becb4037c07147e9/freedom-farm/index.html" frameborder="0" width="100%" height="800"></iframe>
@@ -25,13 +25,17 @@ Homies began in 2009 to fill in.&nbsp;
 
 &nbsp;
 
+# The Dream&nbsp;
+
+Homies began in 2009 to fill in.&nbsp;
+
 If you live on Macarthur Boulevard, chances are you know Homies Empowerment. What started as an afterschool program became a community space, thrift store, and educational initiative located on the opposite building on The FREEdom Store (7637) and The Care Center (7645) Macarthur. With the work of more than 50 people.&nbsp;
 
 ```
 embed: pullquote
-cite: Selena Quiroz
+cite: Selena Quiroz, Freedom Farm Manager
 
-"Apart from learning about others, I was also learning about myself and how to deal with the trauma and overcoming," she said, "and then also seeing a future in that way."
+Apart from learning about others, I was also learning about myself and how to deal with the trauma and overcoming... and then also seeing a future in that way."
 ```
 
 &nbsp;
@@ -48,12 +52,6 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 
 And then yes, but if you are someone who goes to their weekly food banks,
 
-```
-embed: drawpath
-```
-
-&nbsp;
-
 City tripled.&nbsp;
 
 &nbsp;\<\!-- ADD MAP MOVING AROUND FROM THE OLD LOCATION TO THE NEW LOCATION \--\>&nbsp;
@@ -61,10 +59,7 @@ City tripled.&nbsp;
 The thing below will be the map moving around from location to location
 
 ```
-caption: Will appear below the graphic.
-credit: Chart: Jane Doe, BART.
-size: large
-<div style="min-height:593px" id="datawrapper-vis-a1llf"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1llf/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1llf"></script><noscript><img src="https://datawrapper.dwcdn.net/a1llf/full.png" alt="AC Transit Contingency Plan for Emeryville Bus Lines (Locator map)" /></noscript></div>
+embed: drawpath
 ```
 
 &nbsp;
