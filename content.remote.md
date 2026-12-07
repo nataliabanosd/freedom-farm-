@@ -21,8 +21,7 @@ Calfresh cuts, increase in prices.&nbsp;
 Homies began in 2009 to fill in.&nbsp;
 
 ```
-StoryMap
-
+<iframe src="https://uploads.knightlab.com/storymapjs/b1787202feb10893becb4037c07147e9/freedom-farm/index.html" frameborder="0" width="100%" height="800"></iframe>
 ```
 
 &nbsp;
@@ -43,7 +42,7 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 **First video, the dream:**
 
 ```
-<iframe width="560" height="315" src="https://youtu.be/Z0QqO8LUjFo?si=Urgm4DpJBjvT6SSI" title="Freedom Farm, Part 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Z0QqO8LUjFo?si=pfgODYQx1OtHmyOj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
@@ -84,10 +83,8 @@ We’ve lost money, we’ve lost people, we’ve lost buildings, we’ve closed 
 Second Video
 
 ```
-Embed: https://youtu.be/80sZ6aG-WBA?si=C9pULKx7V_b79xha
+<iframe width="560" height="315" src="https://www.youtube.com/embed/80sZ6aG-WBA?si=A7qiy5zI_Q8ukYsy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
-
-&nbsp;
 
 ### Not only that, the country is also changing.&nbsp;
 
@@ -95,7 +92,11 @@ Embed: https://youtu.be/80sZ6aG-WBA?si=C9pULKx7V_b79xha
 
 Prices have increased. It costs a lot to live in California. Costs of groceries CA-based
 
-—&nbsp;
+```
+<iframe title="Bay Area Grocery Prices Climb Further Above U.S. Average" aria-label="Line chart" id="datawrapper-chart-1t8i9" src="https://datawrapper.dwcdn.net/1t8i9/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="485" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+```
+
+&nbsp;
 
 Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 
