@@ -20,8 +20,6 @@ Start with 2-3 photos along with text → Text with pictures laid out.&nbsp;
 
 Calfresh cuts, increase in prices.&nbsp;
 
-&nbsp;
-
 ```
 
 ```
