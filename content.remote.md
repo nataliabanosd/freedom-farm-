@@ -1,7 +1,3 @@
-&nbsp;
-
-The video of the plants:
-
 By Natalia Baños Delgado, Sarah Banapour, Hadeel Eljarrari, Sharon Ochola and Nadege Bizimungu.
 
 # The Sisters
