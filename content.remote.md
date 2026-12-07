@@ -1,10 +1,4 @@
-\<\!--  
-This file is your story, written in Markdown. Plain paragraphs, headings  
-(\#\# Heading), \*italics\*, \*\*bold\*\*, links and lists work as usual. Photos,  
-charts, videos and other media go inside code blocks (three backticks on a  
-line, the embed, three backticks on a line). README.md explains every option.  
-This note is a hidden comment and never appears on the website.  
-\--\>
+&nbsp;
 
 The video of the plants:
 
