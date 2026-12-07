@@ -1,16 +1,43 @@
-<!--
-  This file is your story, written in Markdown. Plain paragraphs, headings
-  (## Heading), *italics*, **bold**, links and lists work as usual. Photos,
-  charts, videos and other media go inside code blocks (three backticks on a
-  line, the embed, three backticks on a line). README.md explains every option.
-  This note is a hidden comment and never appears on the website.
--->
+\<\!--  
+This file is your story, written in Markdown. Plain paragraphs, headings  
+(\#\# Heading), \*italics\*, \*\*bold\*\*, links and lists work as usual. Photos,  
+charts, videos and other media go inside code blocks (three backticks on a  
+line, the embed, three backticks on a line). README.md explains every option.  
+This note is a hidden comment and never appears on the website.  
+\--\>
+
+The video of the plants:
+
+By Natalia Baños Delgado, Sarah Banapour, Hadeel Eljarrari, Sharon Ochola and Nadege Bizimungu.
+
+# The Sisters
+
+Start with 2-3 photos along with text → Text with pictures laid out.&nbsp;
+
+1-2 paragraphs: They’re here to get food.&nbsp;
+
+## What is happening that has brought them there, why now?
+
+Calfresh cuts, increase in prices.&nbsp;
 
 &nbsp;
 
-Begging with the two sisters, maybe have photoessay?
+```
+
+```
+
+&nbsp;
 
 # The Dream&nbsp;
+
+Homies began in 2009 to fill in.&nbsp;
+
+```
+StoryMap
+
+```
+
+&nbsp;
 
 If you live on Macarthur Boulevard, chances are you know Homies Empowerment. What started as an afterschool program became a community space, thrift store, and educational initiative located on the opposite building on The FREEdom Store (7637) and The Care Center (7645) Macarthur. With the work of more than 50 people.&nbsp;
 
@@ -28,20 +55,20 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 **First video, the dream:**
 
 ```
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z0QqO8LUjFo?si=2VVgoRIYhUCAu748" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://youtu.be/Z0QqO8LUjFo?si=Urgm4DpJBjvT6SSI" title="Freedom Farm, Part 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
 
 And then yes, but if you are someone who goes to their weekly food banks,
 
-&nbsp;
-
 ```
 embed: drawpath
 ```
 
 &nbsp;
+
+City tripled.&nbsp;
 
 &nbsp;\<\!-- ADD MAP MOVING AROUND FROM THE OLD LOCATION TO THE NEW LOCATION \--\>&nbsp;
 
@@ -56,20 +83,20 @@ size: large
 
 &nbsp;
 
-Fannie Lou Hamer’s Framework
+[Time lapse of the MacArthur plot](https://canva.link/27k8syggnoghfou)
 
-&nbsp;
+Add Juxtapose of the plot
+
+Fannie Lou Hamer’s Framework \- what guides their work
 
 # The Reality
-
-&nbsp;
 
 We’ve lost money, we’ve lost people, we’ve lost buildings, we’ve closed initiatives.&nbsp;
 
 Second Video
 
 ```
-Embed: Video
+Embed: https://youtu.be/80sZ6aG-WBA?si=C9pULKx7V_b79xha
 ```
 
 &nbsp;
@@ -78,36 +105,18 @@ Embed: Video
 
 &nbsp;
 
-Prices have increased.&nbsp;
+Prices have increased. It costs a lot to live in California. Costs of groceries CA-based
 
 —&nbsp;
 
 Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 
 ```
-Embed: timeline
-
+<iframe width="100%" height="400" src="https://time.graphics/embed?v=1&id=1069234" frameborder="0" allowfullscreen></iframe>
+<div><a  style="font-size: 12px; text-decoration: none;" title="Visualize project" href="https://time.graphics">Visualize project</a></div>
 ```
 
 &nbsp;
-
-### The people
-
-&nbsp;
-
-Who do they help? The people and what they do.
-
-&nbsp;
-
-```
-Embed: Storymap
-```
-
-&nbsp;
-
-Include images of them?
-
-What is their story? Fill in with text of their statements, could be pictures in the back and pop ups throughout with the quotes.&nbsp;
 
 &nbsp;
 
@@ -126,13 +135,13 @@ Photo essay of the farm now:
 7. Pics  
 8. Closing with sisters having food
 
-&nbsp;
-
 ```
 Embed: Scrollyphotos
 ```
 
 &nbsp;
+
+Text about the sisters and to sum up the story.
 
 &nbsp;
 
