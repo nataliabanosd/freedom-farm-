@@ -1,5 +1,3 @@
-By Natalia Baños Delgado, Sarah Banapour, Hadeel Eljarrari, Sharon Ochola and Nadege Bizimungu.
-
 # The Sisters
 
 Start with 2-3 photos along with text → Text with pictures laid out.&nbsp;
@@ -11,10 +9,11 @@ Start with 2-3 photos along with text → Text with pictures laid out.&nbsp;
 Calfresh cuts, increase in prices.&nbsp;
 
 ```
+embed: pullquote
+cite: Esmeralda Vargas
 
+"It's very, very expensive to live in the Bay Area," she said. "We're not on the street; we're able to pay our rent and everything. I just wanted to help him more."
 ```
-
-&nbsp;
 
 # The Dream&nbsp;
 
@@ -30,9 +29,9 @@ If you live on Macarthur Boulevard, chances are you know Homies Empowerment. Wha
 
 ```
 embed: pullquote
-cite: Someone you interviewed
+cite: Selena Quiroz
 
-Maybe make this a quote of Selena and what homies has given her or like why she joined?
+"Apart from learning about others, I was also learning about myself and how to deal with the trauma and overcoming," she said, "and then also seeing a future in that way."
 ```
 
 &nbsp;
