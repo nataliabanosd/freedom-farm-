@@ -119,7 +119,40 @@ Photo essay of the farm now:
 8. Closing with sisters having food
 
 ```
-Embed: Scrollyphotos
+embed: scrolly
+position: right
+
+---
+background: scrolly1.jpg
+alt: A train on an elevated track at dusk
+
+**The car left the yard at 4:12 a.m.** Nobody was aboard.
+
+---
+background: scrolly2.jpeg
+
+Security video shows it rolling through the first station.
+
+---
+background: scrolly3.jpg
+position: left
+
+This card sits on the left instead.
+
+---
+background: scrolly4.jpg
+position: left
+
+This card sits on the left instead.
+
+
+---
+background: scrolly5.jpg
+position: left
+
+This card sits on the left instead.
+
+
 ```
 
 &nbsp;
