@@ -107,17 +107,6 @@ Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 
 &nbsp;
 
-Photo essay of the farm now:
-
-1. &nbsp;Establishing shot of line.&nbsp;  
-2. Two sisters with empty food carts  
-3. Hands  
-4. Actually food distribution  
-5. mORE  
-6. Pics  
-7. Pics  
-8. Closing with sisters having food
-
 ```
 embed: scrolly
 position: right
