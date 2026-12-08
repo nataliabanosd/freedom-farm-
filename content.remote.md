@@ -98,32 +98,21 @@ caption: Follow the line as you scroll.
 
 Fannie Lou Hamer’s Framework \- what guides their work
 
-&nbsp;
-
 ```
 embed: scrolly
 position: right
 
 ---
-background: scrolly1.jpg
-alt: Wide establishing shot of the line of people waiting for food.
-
-Rosa Vargas, 50, and her younger sister Esmeralda Vargas, 45, wait in line at FREEdom Farm.They pick up extra food for neighbors, many of whom are seniors who can't make it to the line. “We can see now that the line is a bit longer too, which shows people are struggling,” Rosa said.
+background: 1.png
+alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 
 ---
-background: scrolly2.jpeg
-alt: The sisters' empty carts.
-position: right
-
-Sisters Rosa and Esmeralda Vargas bring two empty carts to FREEdom Farm. Esmeralda's family doesn't qualify for government food aid like CalFresh because her husband's mandatory overtime puts their income over the limit.
+background: 2.png
+alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 
 ---
-background: scrolly3.jpg
-alt: Ticket number 79
-position: left
-
-The sisters' place in line: No. 79. Homies Empowerment hands out numbered tickets to people waiting, sometimes up to 100. Rosa said the line is shorter at the beginning of the month and grows longer toward the end, as people's money runs out.
-
+background: 3.png
+alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 ```
 
 &nbsp;
