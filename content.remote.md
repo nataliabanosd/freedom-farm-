@@ -72,10 +72,14 @@ And then yes, but if you are someone who goes to their weekly food banks,
 
 City tripled.&nbsp;
 
-&nbsp;
-
 ```
+
 embed: drawpath
+source: mapfinal.svg
+alt: The route o
+dot: true
+caption: Follow the line as you scroll.
+
 ```
 
 &nbsp;
@@ -95,13 +99,41 @@ embed: drawpath
 
 Fannie Lou Hamer’s Framework \- what guides their work
 
+&nbsp;
+
+```
+embed: scrolly
+position: right
+
+---
+background: scrolly1.jpg
+alt: Wide establishing shot of the line of people waiting for food.
+
+Rosa Vargas, 50, and her younger sister Esmeralda Vargas, 45, wait in line at FREEdom Farm.They pick up extra food for neighbors, many of whom are seniors who can't make it to the line. “We can see now that the line is a bit longer too, which shows people are struggling,” Rosa said.
+
+---
+background: scrolly2.jpeg
+alt: The sisters' empty carts.
+position: right
+
+Sisters Rosa and Esmeralda Vargas bring two empty carts to FREEdom Farm. Esmeralda's family doesn't qualify for government food aid like CalFresh because her husband's mandatory overtime puts their income over the limit.
+
+---
+background: scrolly3.jpg
+alt: Ticket number 79
+position: left
+
+The sisters' place in line: No. 79. Homies Empowerment hands out numbered tickets to people waiting, sometimes up to 100. Rosa said the line is shorter at the beginning of the month and grows longer toward the end, as people's money runs out.
+
+```
+
+&nbsp;
+
 # The Reality
 
 ```
 <iframe width="560" height="315" src="https://www.youtube.com/embed/LvsZc_bthxQ?si=oOHlnrr7hob2ARP3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
-
-Not only that, the country is also changing.&nbsp;
 
 &nbsp;
 
@@ -119,8 +151,6 @@ Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 <iframe width="100%" height="400" src="https://time.graphics/embed?v=1&id=1069234" frameborder="0" allowfullscreen></iframe>
 <div><a  style="font-size: 12px; text-decoration: none;" title="Visualize project" href="https://time.graphics">Visualize project</a></div>
 ```
-
-&nbsp;
 
 &nbsp;
 
