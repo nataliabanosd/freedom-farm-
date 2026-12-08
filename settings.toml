@@ -17,8 +17,8 @@
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://docs.google.com/document/d/1Sw-MBGn2iGmPTajAuKW4jsM_MbDcqQo1/edit?usp=sharing&ouid=116774248199703837005&rtpof=true&sd=true"
-title = "How an East Oakland farm is fighting to feed its neighbors amid rising prices and SNAP cuts"
-tagline = "On a once-abandoned city lot, a food justice group is feeding working families and immigrants while fighting to stay afloat as its pandemic-era funding disappears."
+title = "How an East Oakland farm is fighting to feed its community amid rising prices and SNAP cuts"
+tagline = "On a once-abandoned city-owned lot, a food justice group is feeding working families and neighbors while trying to stay afloat as its pandemic-era funding runs out."
 byline = "By Hadeel Eljarrari, Nadege Bizimungu, Natalia Baños Delgado, Sarah Banapour and Sharon Ochola."
 date = ""
 # Short summary used by search engines and social media previews.
