@@ -64,9 +64,18 @@ embed: drawpath
 
 &nbsp;
 
-[Time lapse of the MacArthur plot](https://canva.link/27k8syggnoghfou)
+```
+<div style="position: relative; width: 100%; height: 0; padding-top: 72.7564%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAHcz-3XLCM/tcULdKwId7SHOQZ-kpxCPQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHcz-3XLCM&#x2F;tcULdKwId7SHOQZ-kpxCPQ&#x2F;watch?utm_content=DAHcz-3XLCM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">FREEdom Farm Google Earth Time Lapse</a> de Sarah Banapour
+```
 
-Add Juxtapose of the plot
+&nbsp;
 
 Fannie Lou Hamer’s Framework \- what guides their work
 
