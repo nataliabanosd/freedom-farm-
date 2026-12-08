@@ -1,8 +1,30 @@
 # The Sisters
 
-Start with 2-3 photos along with text → Text with pictures laid out.&nbsp;
+&nbsp;
+
+```
+embed: image
+source: image1.jpg
+alt: Shot of the line of people waiting for food 
+float: right
+size: text
+```
+
+&nbsp;
 
 1-2 paragraphs: They’re here to get food.&nbsp;
+
+&nbsp;
+
+```
+embed: image
+source: image2.jpg
+alt: Rosa getting food 
+float: left
+size: text
+```
+
+&nbsp;
 
 ## What is happening that has brought them there, why now?
 
