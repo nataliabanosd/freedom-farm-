@@ -17,8 +17,6 @@ It's very, very expensive to live in the Bay Area, we're not on the street; we'r
 
 &nbsp;
 
-Storymap
-
 ```
 <iframe src="https://uploads.knightlab.com/storymapjs/b1787202feb10893becb4037c07147e9/freedom-farm/index.html" frameborder="0" width="100%" height="800"></iframe>
 ```
@@ -81,15 +79,11 @@ Fannie Lou Hamer’s Framework \- what guides their work
 
 # The Reality
 
-We’ve lost money, we’ve lost people, we’ve lost buildings, we’ve closed initiatives.&nbsp;
-
-Second Video
-
 ```
-<iframe width="560" height="315" src="https://www.youtube.com/embed/80sZ6aG-WBA?si=A7qiy5zI_Q8ukYsy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/LvsZc_bthxQ?si=oOHlnrr7hob2ARP3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-### Not only that, the country is also changing.&nbsp;
+Not only that, the country is also changing.&nbsp;
 
 &nbsp;
 
