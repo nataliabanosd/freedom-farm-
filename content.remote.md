@@ -91,7 +91,6 @@ caption: Follow the line as you scroll.
     src="https://www.canva.com/design/DAHcz-3XLCM/tcULdKwId7SHOQZ-kpxCPQ/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
   </iframe>
 </div>
-<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHcz-3XLCM&#x2F;tcULdKwId7SHOQZ-kpxCPQ&#x2F;watch?utm_content=DAHcz-3XLCM&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">FREEdom Farm Google Earth Time Lapse</a> de Sarah Banapour
 ```
 
 &nbsp;
