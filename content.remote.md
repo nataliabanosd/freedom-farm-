@@ -1,4 +1,4 @@
-# The Sisters
+# **The Sisters**
 
 ```
 embed: image
@@ -43,7 +43,7 @@ It's very, very expensive to live in the Bay Area, we're not on the street; we'r
 
 &nbsp;
 
-# The Dream&nbsp;
+# **The Dream&nbsp;**
 
 Homies began in 2009 to fill in.&nbsp;
 
@@ -106,19 +106,24 @@ caption: FREEdom Farm's connection to Fannie Lou Hamer
 ---
 image: 1.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
+caption: Fannie Lou Hamer in 1971. Photo by photographer Louis Draper. Accessed at https://theclio.com/entry/159436. 
+Corn fields just outside Como, Mississippi, in April 2026. Photo by Jay Marcano for NPR.
 
 ---
 image: 2.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
+caption: Fannie Lou Hamer (standing on the far right) at the Pig Bank at the Freedom Farm Cooperative in Sunflower County, Mississippi, circa 1969. Photographer unknown. Accessed at https://theclio.com/entry/159436.
+Fannie Lou Hamer rallying supporters in Mississippi, 1964. Photo by Ken Thompson, The General Board of Global Ministries of the United Methodist Church, Inc.
 
 ---
 image: 3.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
+caption: Fannie Lou Hamer, Mississippi, July 1971. Photo by Louis Draper.
 ```
 
 &nbsp;
 
-# The Reality
+# **The Reality**
 
 ```
 <iframe width="560" height="315" src="https://www.youtube.com/embed/LvsZc_bthxQ?si=oOHlnrr7hob2ARP3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -143,9 +148,7 @@ Calfresh cuts as well, leading to decreases in Calfresh&nbsp;
 
 &nbsp;
 
-# The Present
-
-&nbsp;
+# **The Present**
 
 ```
 embed: scrolly
