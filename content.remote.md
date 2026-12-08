@@ -1,7 +1,5 @@
 # The Sisters
 
-&nbsp;
-
 ```
 embed: image
 source: image1.jpg
@@ -74,9 +72,7 @@ And then yes, but if you are someone who goes to their weekly food banks,
 
 City tripled.&nbsp;
 
-&nbsp;\<\!-- ADD MAP MOVING AROUND FROM THE OLD LOCATION TO THE NEW LOCATION \--\>&nbsp;
-
-The thing below will be the map moving around from location to location
+&nbsp;
 
 ```
 embed: drawpath
