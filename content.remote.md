@@ -70,16 +70,15 @@ Enter: Who is Rogelio? What is Homies Empowerment about, vid below.&nbsp;
 
 And then yes, but if you are someone who goes to their weekly food banks,
 
-City tripled.&nbsp;
+City tripled rent.&nbsp;
 
 ```
 
 embed: drawpath
 source: mapfinal.svg
-alt: The route o
+alt: The route from Homies Empowerment's previous locations to the FREEdom Farm.
 dot: true
 caption: Follow the line as you scroll.
-
 ```
 
 &nbsp;
