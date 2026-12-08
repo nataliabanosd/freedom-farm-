@@ -112,7 +112,7 @@ embed: drawpath
 source: mapfinal.svg
 alt: The route from Homies Empowerment's previous locations to the FREEdom Farm.
 dot: true
-caption: Follow the line as you scroll.
+caption: Distance between Homies' Empowerment's Freedom Store location and the FREEdom Farm.
 ```
 
 &nbsp;
