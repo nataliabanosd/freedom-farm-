@@ -143,7 +143,7 @@ The sisters' place in line: No. 79. Homies Empowerment hands out numbered ticket
 ---
 background: scrolly4.jpg
 alt: Picking food, wide
-position: left
+position: right
 
 Rosa and Esmeralda choose produce at FREEdom Farm, where people pick what they need instead of getting a pre-packed box.
 
@@ -171,7 +171,7 @@ La Familia staff set up under a green canopy at FREEdom Farm, with a bilingual s
 ---
 background: scrolly8.jpg
 alt: Full carts
-position: left
+position: right
 
 Esmeralda Vargas packs kale, napa cabbage, zucchini, pears and oranges into a cart at FREEdom Farm. She left her job in retail management four years ago to care for her son, who was born prematurely and is autistic. She said the groceries she gets at the farm give her "a cushion" to cover his therapy copays.
 
