@@ -158,8 +158,6 @@ alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer.
 caption: Fannie Lou Hamer, Mississippi, July 1971. Photo by Louis Draper.
 ```
 
-&nbsp;
-
 # **The Reality**
 
 ```
