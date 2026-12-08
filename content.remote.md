@@ -6,8 +6,8 @@
 embed: image
 source: image1.jpg
 alt: Shot of the line of people waiting for food 
-float: right
-size: text
+credit: Photo by Sarah Banapour
+size: full
 ```
 
 &nbsp;
@@ -20,8 +20,8 @@ size: text
 embed: image
 source: image2.jpg
 alt: Rosa getting food 
-float: left
-size: text
+credit: Photo by Sarah Banapour
+size: full
 ```
 
 &nbsp;
