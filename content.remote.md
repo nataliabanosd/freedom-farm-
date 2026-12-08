@@ -124,34 +124,58 @@ position: right
 
 ---
 background: scrolly1.jpg
-alt: A train on an elevated track at dusk
+alt: Wide establishing shot of the line of people waiting for food.
 
-**The car left the yard at 4:12 a.m.** Nobody was aboard.
+Rosa Vargas, 50, and her younger sister Esmeralda Vargas, 45, wait in line at FREEdom Farm.They pick up extra food for neighbors, many of whom are seniors who can't make it to the line. “We can see now that the line is a bit longer too, which shows people are struggling,” Rosa said.
 
 ---
 background: scrolly2.jpeg
+alt: The sisters' empty carts.
+position: right
 
-Security video shows it rolling through the first station.
+Sisters Rosa and Esmeralda Vargas bring two empty carts to FREEdom Farm. Esmeralda's family doesn't qualify for government food aid like CalFresh because her husband's mandatory overtime puts their income over the limit.
 
 ---
 background: scrolly3.jpg
+alt: Ticket number 79
 position: left
 
-This card sits on the left instead.
+The sisters' place in line: No. 79. Homies Empowerment hands out numbered tickets to people waiting, sometimes up to 100. Rosa said the line is shorter at the beginning of the month and grows longer toward the end, as people's money runs out.
 
 ---
 background: scrolly4.jpg
+alt: Picking food, wide
 position: left
 
-This card sits on the left instead.
-
+Rosa and Esmeralda choose produce at FREEdom Farm, where people pick what they need instead of getting a pre-packed box.
 
 ---
 background: scrolly5.jpg
+alt: Rosa -Picking food, close-up
 position: left
 
-This card sits on the left instead.
+"These vegetables are better than even the ones we buy at the grocery store," Rosa said.
 
+---
+background: scrolly6.jpg
+alt: Nizam portrait
+position: left
+
+Arzo Nizam, a registered nurse with La Familia Mobile Health Clinics, has been coming to FREEdom Farm for the past three to four months. La Familia, which has partnered with Homies Empowerment since about 2022, offers free vaccines and health screenings without asking about insurance or immigration status. "I have noticed since ICE activity it is a lot less people and people wearing masks," Nizam said.
+
+---
+background: scrolly7.jpg
+alt: Nizam with colleagues
+position: left
+
+La Familia staff set up under a green canopy at FREEdom Farm, with a bilingual sign listing free flu and COVID-19 vaccines and blood pressure, glucose and A1C screenings. Many of the people they see have never had their blood sugar tested. The mobile clinic loses its funding at the end of December, and its Dec. 2 visit was its last scheduled stop at the farm.
+
+---
+background: scrolly8.jpg
+alt: Full carts
+position: left
+
+Esmeralda Vargas packs kale, napa cabbage, zucchini, pears and oranges into a cart at FREEdom Farm. She left her job in retail management four years ago to care for her son, who was born prematurely and is autistic. She said the groceries she gets at the farm give her "a cushion" to cover his therapy copays.
 
 ```
 
