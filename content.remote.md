@@ -99,19 +99,20 @@ caption: Follow the line as you scroll.
 Fannie Lou Hamer’s Framework \- what guides their work
 
 ```
-embed: scrolly
-position: right
+embed: slideshow
+aspect: 3x2
+caption: FREEdom Farm's connection to Fannie Lou Hamer
 
 ---
-background: 1.png
+image: 1.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 
 ---
-background: 2.png
+image: 2.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 
 ---
-background: 3.png
+image: 3.png
 alt: Slide describing FREEdom Farm's frameowkr inspired in Fannie Lou Hamer. 
 ```
 
