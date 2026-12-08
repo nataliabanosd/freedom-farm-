@@ -2,7 +2,7 @@
 
 ```
 embed: image
-source: image1.jpg
+source: 1blur.png
 alt: Shot of the line of people waiting for food 
 credit: Photo by Sarah Banapour
 size: full
@@ -155,7 +155,7 @@ embed: scrolly
 position: right
 
 ---
-background: scrolly1.jpg
+background: 3blur.png
 alt: Wide establishing shot of the line of people waiting for food.
 
 Rosa Vargas, 50, and her younger sister Esmeralda Vargas, 45, wait in line at FREEdom Farm.They pick up extra food for neighbors, many of whom are seniors who can't make it to the line. “We can see now that the line is a bit longer too, which shows people are struggling,” Rosa said.
